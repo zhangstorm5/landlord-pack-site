@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Small Landlord Compliance Pack — The complete compliance file system for 1–4 unit landlords</title>
+<meta name="description" content="30 fill-in forms from screening to eviction: rental application, lease, deposit, lead-paint disclosure, fair-housing self-check, and a 50-state quick reference. One payment of $97. Not legal advice.">
+<style>
+:root{
+  color-scheme: light dark;
+  --bg:#ffffff; --bg-alt:#edf1f4; --panel:#ffffff; --panel-2:#f6f8fa;
+  --ink:#13222f; --ink-2:#46586a; --ink-3:#68798a; --line:#d7dfe6; --line-strong:#b9c7d2;
+  --navy:#0d2a47; --navy-deep:#081c31; --navy-panel:#123356;
+  --amber:#f0a92e; --amber-dark:#8a5a05; --amber-soft:#fdf3dd;
+  --red:#b3261e; --red-soft:#fbeae9; --green:#1c7a44; --green-soft:#e7f4ec;
+  --on-navy:#eef3f8; --on-navy-2:#b9cbdd; --shadow:0 18px 44px rgba(8,28,49,.16); --radius:10px;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#0b141d; --bg-alt:#0f1a25; --panel:#12202e; --panel-2:#0f1c29; --ink:#e9eff5;
+  --ink-2:#aebfcd; --ink-3:#8496a7; --line:#26394b; --line-strong:#38506a; --amber-dark:#f0bc55;
+  --amber-soft:#2b2110; --red:#f0938c; --red-soft:#33191a; --green:#5cc78a; --green-soft:#123324;
+  --shadow:0 18px 44px rgba(0,0,0,.5);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+a{color:var(--navy)} @media (prefers-color-scheme: dark){a{color:#9fc3e8}}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.topbar{position:sticky;top:0;z-index:50;background:var(--navy-deep);color:var(--on-navy);border-bottom:1px solid #1c3a57}
+.topbar .wrap{display:flex;align-items:center;gap:16px;padding-top:10px;padding-bottom:10px}
+.brand{font-weight:800;letter-spacing:.02em;font-size:15px}
+.brand small{display:block;font-weight:400;color:var(--on-navy-2);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.topbar nav{margin-left:auto;display:flex;gap:14px;font-size:13px}
+.topbar nav a{color:var(--on-navy-2);text-decoration:none}
+.btn{display:inline-block;background:var(--amber);color:#231600;font-weight:800;text-decoration:none;
+  padding:12px 22px;border-radius:8px;font-size:16px;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.06)}
+.btn.small{padding:8px 14px;font-size:13px}
+.hero{background:linear-gradient(180deg,var(--navy) 0%,var(--navy-deep) 100%);color:var(--on-navy);padding:56px 0 44px}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 14px;max-width:760px}
+.hero p.lede{font-size:18px;color:var(--on-navy-2);max-width:720px;margin:0 0 22px}
+.fines{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0}
+.fine{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:16px}
+.fine .num{font-size:30px;font-weight:800;color:var(--amber)}
+.fine .what{font-weight:700;margin-top:2px}
+.fine .cite{font-size:12px;color:var(--on-navy-2)}
+.price-line{margin-top:18px;font-size:17px}
+.price-line s{color:var(--on-navy-2);margin-right:8px}
+.price-line strong{font-size:26px;color:#fff}
+section{padding:44px 0}
+section.alt{background:var(--bg-alt)}
+h2{font-size:28px;line-height:1.25;margin:0 0 10px}
+h3{font-size:19px;margin:26px 0 8px}
+.sub{color:var(--ink-2);font-size:17px;max-width:760px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.card h3{margin-top:0}
+.callout{border-left:5px solid var(--amber);background:var(--amber-soft);padding:14px 18px;border-radius:0 8px 8px 0;margin:18px 0}
+.callout.red{border-left-color:var(--red);background:var(--red-soft)}
+.filelist{columns:2;column-gap:28px;font-size:15px}
+.filelist li{break-inside:avoid;margin-bottom:6px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--panel-2)}
+.example{background:var(--navy-panel);color:var(--on-navy);border-radius:var(--radius);padding:22px 24px}
+.example h3{color:#fff;margin-top:0}
+.example table th,.example table td{border-color:#2c4d6e;color:var(--on-navy)}
+.example table th{background:#0d2a47}
+.steps{counter-reset:step;list-style:none;padding:0}
+.steps li{counter-increment:step;padding:10px 0 10px 52px;position:relative;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(step);position:absolute;left:0;top:10px;width:34px;height:34px;border-radius:50%;
+  background:var(--navy);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.faq details{border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin-bottom:10px;background:var(--panel)}
+.faq summary{font-weight:700;cursor:pointer}
+.pricebox{background:var(--navy);color:var(--on-navy);border-radius:var(--radius);padding:28px;text-align:center}
+.pricebox .big{font-size:52px;font-weight:800}
+.pricebox .was{color:var(--on-navy-2);text-decoration:line-through;font-size:20px}
+.pricebox p{color:var(--on-navy-2)}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:13px;color:var(--ink-3)}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--amber-dark)}
+@media (max-width:760px){.hero h1{font-size:30px}.fines{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.filelist{columns:1}.topbar nav{display:none}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <div class="brand">Small Landlord Compliance Pack<small>1–4 unit landlords · USA</small></div>
+  <nav><a href="#inside">What's inside</a><a href="#fines">The fines</a><a href="#compare">Book vs. system</a><a href="#faq">FAQ</a></nav>
+  <a class="btn small" href="https://zhangstorm5.gumroad.com/l/kldxgu">Get the pack — $97</a>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <p class="kicker">Screening · Lease · Deposit · Move-out · Eviction prep</p>
+  <h1>Screen the tenant, sign the lease, return the deposit — without stepping on a federal fine.</h1>
+  <p class="lede">The complete compliance file system for 1–4 unit landlords. 30 fill-in forms, from the first
+  application to the eviction file, plus a 50-state quick reference. Written to be filled in, not figured out.</p>
+  <div class="fines">
+    <div class="fine"><div class="num">$26,262</div><div class="what">Fair-housing civil penalty, first violation</div><div class="cite">HUD administrative case · 24 CFR 180.671 · 2025 amounts, still in force for 2026</div></div>
+    <div class="fine"><div class="num">$49,772<span style="font-size:16px"> / day</span></div><div class="what">Lead-paint RRP penalty, per violation per day</div><div class="cite">EPA · 40 CFR 19.4 · penalties assessed on or after Jan 8, 2025 · applies to firms paid to disturb paint in pre-1978 housing, including the crew you hire at turnover</div></div>
+    <div class="fine"><div class="num">Months of rent</div><div class="what">Lost when an eviction is dismissed over a wrong notice or a wrong deposit return</div><div class="cite">A judge throws the case out; you start over and the unit sits empty</div></div>
+  </div>
+  <p class="price-line"><s>$197</s> <strong>$97 once</strong> · No subscription · Word (.docx) + printable files</p>
+  <p><a class="btn" href="https://zhangstorm5.gumroad.com/l/kldxgu">Get the pack — $97</a></p>
+</div></header>
+
+<section><div class="wrap">
+  <h2>Built for the landlord with no lawyer and no staff</h2>
+  <p class="sub">About 17 million individual landlords in the U.S. own rental property, and nearly three in four
+  own just 1–4 units. No legal department. No property manager. The owner does the screening, the lease,
+  the deposit, and the eviction paperwork — usually after work, usually alone. This pack is built for that person.</p>
+  <div class="grid2">
+    <div class="card"><h3>You just got your first tenant</h3>
+      <p>You found a renter on your own. Now you need an application, a written standard you can apply to
+      everyone, and a lease that holds up. Start with LL-02 (criteria), LL-01 (application), LL-07 (lease).</p></div>
+    <div class="card"><h3>You've been burned once</h3>
+      <p>A deposit dispute, a tenant who stopped paying, a notice the court rejected. The pack's paper trail —
+      rent ledger, deposit receipt, itemized return, proof of service — is what a judge asks for first.</p></div>
+    <div class="card"><h3>Your unit was built before 1978</h3>
+      <p>Federal law requires a lead-paint disclosure and the EPA pamphlet at every lease signing, and a
+      Lead-Safe Certified crew for any paid paint work at turnover. LL-06 covers the disclosure; the RRP warning is on it.</p></div>
+    <div class="card"><h3>You want the eviction to work the first time</h3>
+      <p>Most dismissed evictions fail on paperwork: the wrong number of days, the wrong amount, no proof of
+      delivery. LL-20, LL-21, and the LL-23 file checklist exist so the case is filed complete.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="fines"><div class="wrap">
+  <h2>Three fines that cost more than this pack</h2>
+  <p class="sub">These are maximums, not typical outcomes — but they are the numbers a judge or an agency can
+  reach for, and they are the reason a $97 file system is cheap insurance.</p>
+  <table>
+    <tr><th>What</th><th>Maximum</th><th>Who can impose it</th><th>Source</th></tr>
+    <tr><td>Fair Housing Act violation</td><td><strong>$26,262</strong> first violation; $65,653 with one prior in 5 years; $131,308 with two or more in 7 years</td><td>HUD administrative law judge</td><td>42 U.S.C. 3612(g)(3); 24 CFR 180.671 (2025 inflation adjustment; no 2026 increase, so 2025 amounts still apply)</td></tr>
+    <tr><td>Lead-paint RRP violation</td><td><strong>$49,772 per violation per day</strong></td><td>EPA, under the Toxic Substances Control Act</td><td>40 CFR Part 745, Subpart E; 40 CFR 19.4 (penalties assessed on or after Jan 8, 2025)</td></tr>
+    <tr><td>Deposit returned wrong</td><td>2×–3× the deposit in many states, plus the tenant's attorney fees</td><td>State court, under state deposit statutes</td><td>State law — see LL-A1 for your state's statute</td></tr>
+    <tr><td>Eviction dismissed</td><td>Months of lost rent while you re-file</td><td>The court, for a defective notice</td><td>State eviction procedure — see LL-20 and LL-23</td></tr>
+  </table>
+  <div class="callout red"><strong>What this pack does not do.</strong> It does not make you a lawyer, and it is not legal advice.
+  It gives you the forms, the order to use them in, and the statute to check — so the mistakes that cost
+  $26,262 or a dismissed eviction are the mistakes you can see coming.</div>
+</div></section>
+
+<section id="inside"><div class="wrap">
+  <h2>What's inside — all 30 files, by name</h2>
+  <p class="sub">No "and much more." Here is the full list. Every form is numbered, versioned (v1.0, December 2026),
+  and carries the same disclaimer: general information, not legal advice.</p>
+  <h3>Start here &amp; screening</h3>
+  <ol class="filelist">
+    <li><strong>LL-00</strong> Start Here — How to Use This Pack</li>
+    <li><strong>LL-01</strong> Rental Application</li>
+    <li><strong>LL-02</strong> Written Rental Criteria (fair-housing safe)</li>
+    <li><strong>LL-03</strong> Background &amp; Credit Check Authorization (FCRA)</li>
+    <li><strong>LL-04</strong> Adverse Action / Denial Notice</li>
+    <li><strong>LL-05</strong> Guarantor Application &amp; Agreement</li>
+  </ol>
+  <h3>Disclosures &amp; the lease</h3>
+  <ol class="filelist" start="7">
+    <li><strong>LL-06</strong> Lead-Based Paint Disclosure &amp; Pamphlet Receipt (pre-1978)</li>
+    <li><strong>LL-07</strong> Fixed-Term Residential Lease Agreement</li>
+    <li><strong>LL-08</strong> Month-to-Month Rental Agreement</li>
+    <li><strong>LL-09</strong> Pet Addendum</li>
+    <li><strong>LL-10</strong> Lease Renewal / Amendment</li>
+    <li><strong>LL-11</strong> Sublease Agreement</li>
+  </ol>
+  <h3>Money: deposit &amp; rent</h3>
+  <ol class="filelist" start="13">
+    <li><strong>LL-12</strong> Security Deposit Receipt</li>
+    <li><strong>LL-13</strong> Security Deposit Itemized Return</li>
+    <li><strong>LL-14</strong> Rent Ledger</li>
+    <li><strong>LL-15</strong> Rent Increase Notice</li>
+    <li><strong>LL-16</strong> Late Rent / Demand for Payment</li>
+  </ol>
+  <h3>During the tenancy &amp; move-out</h3>
+  <ol class="filelist" start="18">
+    <li><strong>LL-17</strong> Move-In / Move-Out Condition Checklist (with photo log)</li>
+    <li><strong>LL-18</strong> Maintenance Request Form</li>
+    <li><strong>LL-19</strong> Notice of Entry</li>
+    <li><strong>LL-20</strong> Notice to Pay Rent or Quit</li>
+    <li><strong>LL-21</strong> Non-Renewal Notice</li>
+    <li><strong>LL-22</strong> Abandoned Property Inventory</li>
+    <li><strong>LL-23</strong> Eviction File Checklist</li>
+    <li><strong>LL-28</strong> Move-Out Instructions</li>
+  </ol>
+  <h3>Fair housing — the section that keeps you out of trouble</h3>
+  <ol class="filelist" start="26">
+    <li><strong>LL-24</strong> Fair Housing Self-Check (say this / don't say this)</li>
+    <li><strong>LL-25</strong> Reasonable Accommodation / Modification Request</li>
+    <li><strong>LL-26</strong> Assistance Animal Guide</li>
+    <li><strong>LL-27</strong> Mold &amp; Bed Bug Disclosure</li>
+  </ol>
+  <h3>Appendix</h3>
+  <p><strong>LL-A1</strong> 50-State + DC Quick Reference — federal rules plus a state table with the statute
+  to check for deposit caps, return deadlines, notice periods, and entry rules. Rows we have not yet verified
+  against the statute are marked <strong>TO VERIFY</strong> and must be checked before you rely on them.</p>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="example">
+    <h3>Don't guess what "complete" looks like. Copy it.</h3>
+    <p>Every form in the pack comes with a filled-in standard: what a finished one looks like. Example — the
+    written rental criteria (LL-02) for a fictional landlord:</p>
+    <p><strong>Maple Court Rentals LLC — fictional example, 2-unit building, Ohio</strong></p>
+    <table>
+      <tr><th>Standard</th><th>Filled in</th></tr>
+      <tr><td>Income</td><td>Gross monthly income of 3× rent ($1,400 rent → $4,200). Verified by 2 recent pay stubs + employer call.</td></tr>
+      <tr><td>Credit</td><td>No minimum score. We look at payment history and unpaid rental collections only.</td></tr>
+      <tr><td>Rental history</td><td>No eviction filed in the last 3 years; no unpaid rent in the last 2 years.</td></tr>
+      <tr><td>Occupancy</td><td>2 persons per bedroom, per HUD guidance — 4 persons max in a 2-bedroom.</td></tr>
+      <tr><td>Pets</td><td>One dog under 40 lbs or one cat, $300 refundable pet deposit. Assistance animals are not pets.</td></tr>
+    </table>
+    <p style="color:var(--on-navy-2);font-size:13px">Fictional example for illustration. Your criteria must match your property and your state law.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>The 12-step roadmap, in order</h2>
+  <ol class="steps">
+    <li><strong>Write your criteria first</strong> (LL-02) — before the first showing, before you meet anyone.</li>
+    <li><strong>Take the application</strong> (LL-01) — one per adult occupant.</li>
+    <li><strong>Get the signed authorization</strong> (LL-03) before you pull any credit or background report.</li>
+    <li><strong>Decide in writing</strong> — approve, or deny with LL-04 and the specific criterion not met.</li>
+    <li><strong>Disclose</strong> — lead paint (LL-06) for pre-1978 units; mold / bed bugs where your state requires it (LL-27).</li>
+    <li><strong>Sign the lease</strong> (LL-07 or LL-08) plus addenda (LL-09, LL-10, LL-11).</li>
+    <li><strong>Collect the deposit, give a receipt</strong> (LL-12), and complete the move-in checklist with photos (LL-17).</li>
+    <li><strong>Track every dollar</strong> on the rent ledger (LL-14) from day one.</li>
+    <li><strong>Handle repairs in writing</strong> (LL-18) and give proper entry notice (LL-19).</li>
+    <li><strong>Raise rent only with proper notice</strong> (LL-15) — check your state first.</li>
+    <li><strong>At move-out</strong>, inspect with LL-17, return the deposit itemized (LL-13) inside your state's deadline.</li>
+    <li><strong>If it goes to court</strong>, assemble the file with LL-23 before you file or call an attorney.</li>
+  </ol>
+</div></section>
+
+<section class="alt" id="compare"><div class="wrap">
+  <h2>Book vs. system — why $97</h2>
+  <p class="sub">A book teaches you the law. Loose forms give you pieces. This pack is a system: the forms,
+  the order to use them, the filled-in standard, and the state table — so you don't have to figure out which
+  piece goes where.</p>
+  <table>
+    <tr><th></th><th>Nolo book</th><th>Etsy form bundles</th><th>This pack</th></tr>
+    <tr><td>Price</td><td>$44.99 list ($31.49 on sale, store.nolo.com)</td><td>$5.99–$49</td><td><strong>$97 once</strong> (list $197)</td></tr>
+    <tr><td>What you get</td><td>560-page guide, 30+ downloadable forms</td><td>Scattered fillable PDFs, one topic each</td><td>30 numbered forms + 50-state appendix, in lifecycle order</td></tr>
+    <tr><td>Filled-in standard</td><td>No</td><td>No</td><td>Yes — a completed example for the key forms</td></tr>
+    <tr><td>Fair-housing self-check</td><td>Chapter text</td><td>No</td><td>LL-24 say-this / don't-say-this table + LL-25 + LL-26</td></tr>
+    <tr><td>Eviction file checklist</td><td>No</td><td>No</td><td>LL-23</td></tr>
+    <tr><td>Format</td><td>Book + downloads</td><td>PDF mostly</td><td>Word (.docx) + printable files</td></tr>
+  </table>
+  <div class="callout"><strong>The honest version:</strong> if you want to read about landlord law, buy the Nolo book —
+  it is the better book. If you want to stop guessing which form to use next and just fill one in, that is what
+  this pack is for. Nolo prices checked December 10, 2026 at store.nolo.com; Etsy prices from live listings the same day.</div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Federal rules get you most of the way. Your state finishes the job.</h2>
+  <p class="sub">Fair housing and lead disclosure are federal — the same in all 50 states. Deposit caps, return
+  deadlines, notice periods, and entry rules are state law, and they are all different. The appendix (LL-A1)
+  lists every state plus D.C. with the statute to check. Five states — California, Texas, Florida, New York,
+  and Illinois — were verified against the statute text on December 10, 2026. Any other row is marked
+  <strong>TO VERIFY</strong> — check it yourself before you serve a notice or return a deposit on it.
+  Your city or county may add rules on top: rent control, just-cause eviction, source-of-income protection,
+  and local registration are all local, and the appendix tells you to check them too.</p>
+</div></section>
+
+<section class="alt" id="buy"><div class="wrap">
+  <div class="pricebox">
+    <p style="margin:0">Small Landlord Compliance Pack</p>
+    <p><span class="was">$197</span></p>
+    <p class="big">$97</p>
+    <p>One payment · No subscription · 30 forms + 50-state appendix · Word (.docx) + printable files · 30-day money-back guarantee</p>
+    <!-- Gumroad product draft: https://zhangstorm5.gumroad.com/l/kldxgu (unpublished — do not publish without approval). File upload (ZIP) still needs the Gumroad product editor in the browser. -->
+    <p><a class="btn" href="https://zhangstorm5.gumroad.com/l/kldxgu">Buy on Gumroad — $97</a></p>
+    <p style="font-size:13px">Secure checkout via Gumroad. Instant download after purchase.</p>
+  </div>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap">
+  <h2>Asked by every small landlord</h2>
+  <details><summary>What if it doesn't work for me?</summary>
+  <p>30-day money-back guarantee. If the pack isn't right for you, email us within 30 days of purchase
+  for a full refund — no questions asked, no forms to fill in.</p></details>
+  <details><summary>Is this legal advice?</summary>
+  <p>No. These are general-information templates and fill-in forms. They are not legal advice and do not create
+  an attorney–client relationship. Have a local attorney review any form you rely on for an eviction or a
+  disputed deposit, and check your state's current statute before you rely on any number in the appendix.</p></details>
+  <details><summary>Does it work in my state?</summary>
+  <p>The federal parts (fair housing, lead disclosure, FCRA screening) work everywhere. The state parts —
+  deposit caps, return deadlines, notice periods, entry rules — are in the LL-A1 appendix with the statute to
+  check. Rows marked TO VERIFY must be checked against the statute before you use them.</p></details>
+  <details><summary>What format are the files?</summary>
+  <p>Word (.docx) files you can edit, plus printable versions of every form. US Letter size, designed to print
+  and file.</p></details>
+  <details><summary>Can I use it for more than one property?</summary>
+  <p>Yes. One purchase covers your own rental properties — print and reuse the forms as often as you need for
+  your own tenancies. Do not resell or redistribute the pack.</p></details>
+  <details><summary>I already have a lease. Do I still need this?</summary>
+  <p>The lease is one form of thirty. Most landlords who get in trouble get in trouble on screening, on the
+  deposit return, or on the eviction notice — not on the lease itself. The pack covers the whole lifecycle.</p></details>
+  <details><summary>What if my unit was built after 1978?</summary>
+  <p>Skip LL-06 (lead disclosure) — it only applies to pre-1978 housing. Everything else still applies.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <p><strong>Disclaimer.</strong> Small Landlord Compliance Pack, Version 1.1, December 2026. All content is
+  general information and fill-in templates for U.S. residential landlords. It is not legal advice, does not
+  create an attorney–client relationship, and is not affiliated with or endorsed by HUD, EPA, or any state
+  agency. Laws change and vary by state and locality — check the current statute for your property before
+  relying on any form or number in this pack. Penalty figures cited: HUD fair-housing civil penalty,
+  24 CFR 180.671 (2025 amounts, still in force for 2026); EPA RRP maximum, 40 CFR 19.4 (penalties assessed
+  on or after January 8, 2025). All other state figures in the appendix are marked TO VERIFY until checked
+  against the statute.</p>
+  <p>© 2026 Small Landlord Compliance Pack · jadeite.my.id</p>
+</div></footer>
+</body>
+</html>
